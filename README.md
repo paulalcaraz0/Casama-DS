@@ -8,11 +8,13 @@ Data: Philippine Statistics Authority (PSA) OpenSTAT API, January 2018 to Octobe
 
 | | |
 |---|---|
-| **Team** | _[Member 1]_, _[Member 2]_, _[Member 3]_, _[Member 4]_ |
-| **Course** | _[Course code, Data Science]_ |
-| **Instructor** | _[Professor's name]_ |
+| **Team** | John Alcaraz, Paul Alcaraz, Theodore Bunquin, Christian Nayre, Daniel Villanueva |
+| **Course** | CS-414 |
+| **Instructor** | Dr. Francis Jesmar Montalbo |
 | **Partner project** | Casama (3rd Year, Application Development) |
 | **Presentation format** | ASEAN Data Science Explorers (problem → data → analysis → insights → recommendations → impact) |
+| **Video length** | 8–10 minutes (script: [`data_science/VIDEO_SCRIPT.md`](data_science/VIDEO_SCRIPT.md)) |
+| **Slide deck** | _[paste the shared slide deck link here]_ |
 | **Interactive dashboard** | _[paste the shared dashboard link here]_ |
 | **Video** | _[paste the video link here]_ |
 
