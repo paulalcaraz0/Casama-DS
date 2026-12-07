@@ -12,11 +12,7 @@ Data: Philippine Statistics Authority (PSA) OpenSTAT API, January 2018 to Octobe
 | **Course** | CS-414 |
 | **Instructor** | Dr. Francis Jesmar Montalbo |
 | **Partner project** | Casama (3rd Year, Application Development) |
-| **Presentation format** | ASEAN Data Science Explorers (problem → data → analysis → insights → recommendations → impact) |
-| **Video length** | 8–10 minutes (script: [`data_science/VIDEO_SCRIPT.md`](data_science/VIDEO_SCRIPT.md)) |
-| **Slide deck** | _[paste the shared slide deck link here]_ |
-| **Interactive dashboard** | _[paste the shared dashboard link here]_ |
-| **Video** | _[paste the video link here]_ |
+| **Video** | (https://drive.google.com/file/d/1uO_KkDgUP-ZPnLHZzx_GCPUniDIGoDBV/view?usp=sharing) |
 
 ---
 
